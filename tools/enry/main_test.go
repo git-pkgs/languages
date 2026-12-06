@@ -27,3 +27,24 @@ func TestProtocol(t *testing.T) {
 		}
 	}
 }
+
+func TestLargeRequest(t *testing.T) {
+	var input, output bytes.Buffer
+	content := append([]byte("package main\n"), bytes.Repeat([]byte("// padding\n"), 50000)...)
+	if err := json.NewEncoder(&input).Encode(request{Mode: "path", Name: "big.go", Content: content}); err != nil {
+		t.Fatal(err)
+	}
+	if input.Len() <= 256*1024 {
+		t.Fatalf("request is %d bytes, want more than 256 KiB", input.Len())
+	}
+	if err := run(&input, &output); err != nil {
+		t.Fatal(err)
+	}
+	var resp response
+	if err := json.NewDecoder(&output).Decode(&resp); err != nil {
+		t.Fatal(err)
+	}
+	if resp.Language != "Go" {
+		t.Fatal(resp)
+	}
+}

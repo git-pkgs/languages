@@ -2,8 +2,8 @@
 package main
 
 import (
-	"bufio"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"os"
@@ -35,12 +35,14 @@ func run(input io.Reader, output io.Writer) error {
 		all = append(all, language)
 	}
 	sort.Strings(all)
-	scanner := bufio.NewScanner(input)
-	scanner.Buffer(make([]byte, 128*1024), 256*1024)
+	// No line limit: samples can be any size.
+	decoder := json.NewDecoder(input)
 	encoder := json.NewEncoder(output)
-	for scanner.Scan() {
+	for {
 		var req request
-		if err := json.Unmarshal(scanner.Bytes(), &req); err != nil {
+		if err := decoder.Decode(&req); errors.Is(err, io.EOF) {
+			return nil
+		} else if err != nil {
 			return err
 		}
 		var language string
@@ -58,5 +60,4 @@ func run(input io.Reader, output io.Writer) error {
 			return err
 		}
 	}
-	return scanner.Err()
 }
