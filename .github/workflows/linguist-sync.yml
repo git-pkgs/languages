@@ -165,5 +165,5 @@ jobs:
           elif [ -n "$issue" ]; then
             gh issue comment "$issue" --body "Failed again: $RUN_URL"
           else
-            gh issue create --title "$TITLE" --body "Scheduled run failed: $RUN_URL"
+            gh issue create --title "$TITLE" --body "Run failed: $RUN_URL"
           fi

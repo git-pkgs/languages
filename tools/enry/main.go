@@ -2,7 +2,6 @@
 package main
 
 import (
-	"bufio"
 	"encoding/json"
 	"errors"
 	"fmt"
@@ -36,8 +35,8 @@ func run(input io.Reader, output io.Writer) error {
 		all = append(all, language)
 	}
 	sort.Strings(all)
-	// A Decoder has no line limit; whole-file requests can exceed any fixed buffer.
-	decoder := json.NewDecoder(bufio.NewReader(input))
+	// No line limit: samples can be any size.
+	decoder := json.NewDecoder(input)
 	encoder := json.NewEncoder(output)
 	for {
 		var req request
