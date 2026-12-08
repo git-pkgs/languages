@@ -1,7 +1,7 @@
 {
-  "revision": "5fbdfcb8133be2bed88bf3ce62b2335f50474525",
+  "revision": "a222cb962aa0ee107021a2a5f612e37b2dca8383",
   "byte_limit": 65536,
-  "tokens": 2597544,
+  "tokens": 2669155,
   "samples": [
     {
       "path": "1C Enterprise/Catalog.ИсходящиеПисьма.Form.ФормаЭлемента.Form.Module.bsl",
@@ -218,6 +218,30 @@
       "language": "APL",
       "prefix_sha256": "5a0afc2b3a653745d318f68e99fcb32421e92e45751ad2396c2cd13a7a2d8402",
       "bytes": 144
+    },
+    {
+      "path": "ARM Assembly/irq_armv7m.s",
+      "language": "ARM Assembly",
+      "prefix_sha256": "47546f2bd1aeb231455389c0a2968297c112409315e24648ad8e8db255314216",
+      "bytes": 12697
+    },
+    {
+      "path": "ARM Assembly/sleep.s",
+      "language": "ARM Assembly",
+      "prefix_sha256": "ad3b45ee4bee478a91b1b6ce795f0adbbfe0e77ff772feb102bc8c410095fbeb",
+      "bytes": 2819
+    },
+    {
+      "path": "ARM Assembly/startup_ARMCM4.s",
+      "language": "ARM Assembly",
+      "prefix_sha256": "90c2a6be550692c06e93769aa25ce45ce678659b16c9e20cefa20f534b4eb3fb",
+      "bytes": 6641
+    },
+    {
+      "path": "ARM Assembly/syntax_test.s",
+      "language": "ARM Assembly",
+      "prefix_sha256": "9e1bdc0eabf08f924cdae9c2e04f457e767de4b77027d90800a0cd042f86886d",
+      "bytes": 1968
     },
     {
       "path": "ASL/example.asl",
@@ -712,6 +736,12 @@
       "bytes": 4009
     },
     {
+      "path": "Artistic Style Configuration/filenames/.astylerc",
+      "language": "Artistic Style Configuration",
+      "prefix_sha256": "05ce23008996eb0ad88714a672db173c2b3306baa48e56255312ddc3b0b7081a",
+      "bytes": 414
+    },
+    {
       "path": "AsciiDoc/encoding.asciidoc",
       "language": "AsciiDoc",
       "prefix_sha256": "d74e3540ae340b8aee87b363911285cdc4e0bfdd331747e0f8a1c4dfe1ba2a08",
@@ -844,6 +874,36 @@
       "bytes": 277
     },
     {
+      "path": "AviSynth/DoomDelogo.avsi",
+      "language": "AviSynth",
+      "prefix_sha256": "e77a67ec211ff967ae85e1e7408f4d3036f269dbf722fd9c407e68a4955a9611",
+      "bytes": 7784
+    },
+    {
+      "path": "AviSynth/Logo.avsi",
+      "language": "AviSynth",
+      "prefix_sha256": "5dc18d3b9ddbadc7e016901f8d1bb34ad78a34e6a783d4d0a4165a0d126479f9",
+      "bytes": 7740
+    },
+    {
+      "path": "AviSynth/LumScaleComparison.avs",
+      "language": "AviSynth",
+      "prefix_sha256": "f5e9364bad4950fbef910b7e1ef98ec0e3c85669f47ccb0d4471fb1d8264dc99",
+      "bytes": 8243
+    },
+    {
+      "path": "AviSynth/example_1.avs",
+      "language": "AviSynth",
+      "prefix_sha256": "9a79968c2da2797759dfddf36b2a9d7f530bbe6e091697c1ba69f7863beb1857",
+      "bytes": 963
+    },
+    {
+      "path": "AviSynth/example_2.avs",
+      "language": "AviSynth",
+      "prefix_sha256": "6c825c6e097781410ff04def01a53bab9198c087947e295af5f9fe029bd19f5f",
+      "bytes": 384
+    },
+    {
       "path": "Avro IDL/user.avdl",
       "language": "Avro IDL",
       "prefix_sha256": "9aeade52e0344791eb357ab590693b136c9b4fe0935318087ee1aca8c6624cf0",
@@ -940,10 +1000,52 @@
       "bytes": 715
     },
     {
+      "path": "BASIC/mugwump.bas",
+      "language": "BASIC",
+      "prefix_sha256": "5dc9d4c1b6f9662fae88d6abd1aac322f3b7bd7abc61aca68e2a7fe1f4e1973c",
+      "bytes": 1578
+    },
+    {
       "path": "BASIC/spacesc.bas",
       "language": "BASIC",
       "prefix_sha256": "92f420fb51f52adb62e96ddbc229bddf53fe564fe450735de098883c0c3b4053",
       "bytes": 12841
+    },
+    {
+      "path": "BBC BASIC/armtest.bas",
+      "language": "BBC BASIC",
+      "prefix_sha256": "1932fc503629ce393d288d1fbde1c68e1158b86868055b03d9f735d8f24ef59c",
+      "bytes": 3593
+    },
+    {
+      "path": "BBC BASIC/cube.bas",
+      "language": "BBC BASIC",
+      "prefix_sha256": "332e9c49e1bf4cf05108281de3ec642f782a005d594ed2a0ee51caf5dcf5c23e",
+      "bytes": 2303
+    },
+    {
+      "path": "BBC BASIC/fireworks.bas",
+      "language": "BBC BASIC",
+      "prefix_sha256": "f2d4735197f277cca10dbbe91eb8f10d9aa47311754a51a3e4bdfb1a1e3047d5",
+      "bytes": 443
+    },
+    {
+      "path": "BBC BASIC/mode_test_2.bas",
+      "language": "BBC BASIC",
+      "prefix_sha256": "b7f5676e2cd364b41a214bbf4b85fa8d0f6c04117cbdaf18b04d24835ad97ecf",
+      "bytes": 1273
+    },
+    {
+      "path": "BBC BASIC/syntax_test.bas",
+      "language": "BBC BASIC",
+      "prefix_sha256": "c06f4e9676e15dda92efdff9657e3436d5951ff021fe9c3a39a93b7498e79a40",
+      "bytes": 1367
+    },
+    {
+      "path": "BBC BASIC/vtest.bas",
+      "language": "BBC BASIC",
+      "prefix_sha256": "070fbd0419bd39fd7d72ea275d0f698e71a2202c6d70456a1dcffc0c1d83d1fe",
+      "bytes": 2995
     },
     {
       "path": "BBCode/guide.bbcode",
@@ -2140,6 +2242,12 @@
       "bytes": 8459
     },
     {
+      "path": "CLIPS/coinchange.clp",
+      "language": "CLIPS",
+      "prefix_sha256": "0aa6f215f1673b4219d9959c85e28418df51d019e9d41224b0c7651fcebd84ef",
+      "bytes": 3821
+    },
+    {
       "path": "CLIPS/demo.clp",
       "language": "CLIPS",
       "prefix_sha256": "41d4774536ed4d909de1b9253cd0aacf413eb7434e4d8213019ab9cee0ae594d",
@@ -2150,6 +2258,30 @@
       "language": "CLIPS",
       "prefix_sha256": "50ce4f5182cdedaf48d4ee3a9cb9e83af2e4bbdddd52f52889a11e439de14eef",
       "bytes": 5036
+    },
+    {
+      "path": "CLLE/PACK.JX.clp",
+      "language": "CLLE",
+      "prefix_sha256": "6b45e0782c11891238996d7f120bc4264fe697481bd22039e8de6c89b6cb8f3c",
+      "bytes": 1051
+    },
+    {
+      "path": "CLLE/dspzipclp.clle",
+      "language": "CLLE",
+      "prefix_sha256": "e3749ad4c37ac7292b8fbb6d645519a45f5902ecb4af05648c9da2d4cfdb788b",
+      "bytes": 3505
+    },
+    {
+      "path": "CLLE/endalljobc.clp",
+      "language": "CLLE",
+      "prefix_sha256": "6a7b0cee9daeaa45aa469ade35577258a7a42b618472f8cd16b87b10e7a528ad",
+      "bytes": 1012
+    },
+    {
+      "path": "CLLE/trace.clle",
+      "language": "CLLE",
+      "prefix_sha256": "b344d1766e666fe8ae784c46468c5f9dd176a4f1cd2d12da9793ac663fb60a9d",
+      "bytes": 1449
     },
     {
       "path": "CMake/filenames/CMakeLists.txt",
@@ -2498,6 +2630,18 @@
       "language": "CartoCSS",
       "prefix_sha256": "f6f3360d4bd725cb43a4288aed582868327c6992d630e2ef79bbe742e43ba2eb",
       "bytes": 60760
+    },
+    {
+      "path": "Cedar/agentz_agent.cedar",
+      "language": "Cedar",
+      "prefix_sha256": "815cb101ba94962069bd0c54bcabd9df5137a221b2019fa5f4c577f4217ce909",
+      "bytes": 2571
+    },
+    {
+      "path": "Cedar/jans_policy_get.cedar",
+      "language": "Cedar",
+      "prefix_sha256": "1efe3100054d668bac88c50f314f7d38de8427cdcd45ecbec826d09bd471dacd",
+      "bytes": 362
     },
     {
       "path": "Ceylon/Foo.ceylon",
@@ -3184,6 +3328,18 @@
       "bytes": 944
     },
     {
+      "path": "Compact/Ownable.compact",
+      "language": "Compact",
+      "prefix_sha256": "89cbf980313c96a1e109c81b19d5b02425cad12c5ffbee9004fefddc7d5f76a9",
+      "bytes": 13759
+    },
+    {
+      "path": "Compact/ShieldedMultiSigV2.compact",
+      "language": "Compact",
+      "prefix_sha256": "e0b65c18c580ef2f5dfdca4aced449fa499e9c4877b95482cfa340d2a90f7bc3",
+      "bytes": 10946
+    },
+    {
       "path": "Component Pascal/Example.cp",
       "language": "Component Pascal",
       "prefix_sha256": "37f316615373f463304e07125cc551564d03878643a80715c28c25de757ad568",
@@ -3448,6 +3604,66 @@
       "bytes": 3376
     },
     {
+      "path": "DAX/function-definitions.dax",
+      "language": "DAX",
+      "prefix_sha256": "f7ad5e1663d116ec619a0c2611911a85697b5a94c154132b6eaa0cf85d6ec83f",
+      "bytes": 2112
+    },
+    {
+      "path": "DAX/function-info-view-model.dax",
+      "language": "DAX",
+      "prefix_sha256": "9a4045049c1f0a43f4a8e6e919ea63b0423afafe9fa7c033130b56469a8a7424",
+      "bytes": 3083
+    },
+    {
+      "path": "DAX/literals-and-escapes.dax",
+      "language": "DAX",
+      "prefix_sha256": "6d23190d37b9661f699eee3959dd20ca376c002a5c5f432c089693b4462a7d3d",
+      "bytes": 1517
+    },
+    {
+      "path": "DAX/measures-visual-calculations.dax",
+      "language": "DAX",
+      "prefix_sha256": "7cdd249ee73da3e8452b261e693986ce6e3ae2df679e4fb32e13b77cc45e750d",
+      "bytes": 1510
+    },
+    {
+      "path": "DAX/measures-window-functions.dax",
+      "language": "DAX",
+      "prefix_sha256": "58e470930ee2edcddc034e27da24a2c469355c6d8ce7615808960b1edb996b6d",
+      "bytes": 4399
+    },
+    {
+      "path": "DAX/query-define-measures.dax",
+      "language": "DAX",
+      "prefix_sha256": "c97d5aa46a893ab6281fe8070588ef057524ed9b7734d1ad5457eb405e0d0a8d",
+      "bytes": 3194
+    },
+    {
+      "path": "DAX/query-info-view-tables.dax",
+      "language": "DAX",
+      "prefix_sha256": "e898f1e8465b372a74e8742aefe5c9bc80f56c48c581ce436c8001e259f3e19d",
+      "bytes": 272
+    },
+    {
+      "path": "DAX/query-lowercase-keywords.dax",
+      "language": "DAX",
+      "prefix_sha256": "62a59dfc4de7c9a0a6ff7312dd7e514ae29cdc46e32c362e3a100c7bee6792de",
+      "bytes": 1955
+    },
+    {
+      "path": "DAX/query-tutorial-script.dax",
+      "language": "DAX",
+      "prefix_sha256": "e8c66ce3ae11eac518626ec3f77b1a63503b25fae7e5bc3196f65da728894880",
+      "bytes": 8328
+    },
+    {
+      "path": "DAX/query-visual-shape.dax",
+      "language": "DAX",
+      "prefix_sha256": "7ec54c3c38ebbce87f61dd0f33ff39c13bc580a694c54fd784aa97d655ec0875",
+      "bytes": 2081
+    },
+    {
       "path": "DIGITAL Command Language/fis_gtm_kitinstal.com",
       "language": "DIGITAL Command Language",
       "prefix_sha256": "28bcfa6905e6a8f740edfe9bf43f8a1225be8c699680d2ea7209e75d65a7a746",
@@ -3568,6 +3784,18 @@
       "bytes": 3539
     },
     {
+      "path": "DataFlex/TestRunner.pkg",
+      "language": "DataFlex",
+      "prefix_sha256": "b472f2f6b526f58f605c7937be73d4a433dee3b72c1cd390182aceda6d7ae1ae",
+      "bytes": 7798
+    },
+    {
+      "path": "DataFlex/UnixTime.pkg",
+      "language": "DataFlex",
+      "prefix_sha256": "8bc93645fd4feef4c1bf2fe86b88f2459ac2b1cf0592230a1c08fb134f552a63",
+      "bytes": 4567
+    },
+    {
       "path": "DataWeave/customInterpolator.dwl",
       "language": "DataWeave",
       "prefix_sha256": "cee0ff060b7622ffd72b87e887e9973da251d95991e3d52cb7c697ea69164009",
@@ -3620,6 +3848,18 @@
       "language": "DenizenScript",
       "prefix_sha256": "2eec03121a7d5d69b890403332601d26637fe87e76d79305ce4e23ae520793f8",
       "bytes": 4485
+    },
+    {
+      "path": "Device Modeling Language/sample-device.dml",
+      "language": "Device Modeling Language",
+      "prefix_sha256": "2dfd7cc1507d971a19bc2a5b9350592adaa10d70c3c5dfb95b41941bba91dd6d",
+      "bytes": 1818
+    },
+    {
+      "path": "Device Modeling Language/sample-interface.dml",
+      "language": "Device Modeling Language",
+      "prefix_sha256": "0f14c42a0c80a25adbabea3cfd16c47f8f06a99a40802c7235caf9336c1e10b0",
+      "bytes": 221
     },
     {
       "path": "Dhall/largeExpressionA.dhall",
@@ -3754,10 +3994,22 @@
       "bytes": 2243
     },
     {
+      "path": "Dune/filenames/dune",
+      "language": "Dune",
+      "prefix_sha256": "c46e388e6cde1e4c67ffdd1d4d32a07d49f279cf2c9fae4890644d2a9b8030c2",
+      "bytes": 2909
+    },
+    {
       "path": "Dune/filenames/dune-project",
       "language": "Dune",
       "prefix_sha256": "558d9fc571021b7efe1c47fc1129b9433ced0a15d23422983295b912d68ef8a6",
       "bytes": 1176
+    },
+    {
+      "path": "Dune/filenames/dune-workspace",
+      "language": "Dune",
+      "prefix_sha256": "18d9eaf0929e7589d15f6615e630363cfad4ea979fa51a89e53a2f1b0f05270b",
+      "bytes": 92
     },
     {
       "path": "E/Extends.E",
@@ -3908,6 +4160,18 @@
       "language": "Earthly",
       "prefix_sha256": "0b22d7536d2149d988b98c597f702c05ca29bd1c530de9ed2bdddec6d38f14ea",
       "bytes": 511
+    },
+    {
+      "path": "EasyCrypt/Pedersen.ec",
+      "language": "EasyCrypt",
+      "prefix_sha256": "f0eb227113dca189e7a75f969bad57e414fc597d169fa6bbcba392982e1e72a3",
+      "bytes": 5115
+    },
+    {
+      "path": "EasyCrypt/SchnorrPK.ec",
+      "language": "EasyCrypt",
+      "prefix_sha256": "623658ac0b13e035c0522974b0975cbbb713ed410162d9b751b76388fb4cf43c",
+      "bytes": 5071
     },
     {
       "path": "Easybuild/bzip2-1.0.6-GCC-4.9.2.eb",
@@ -4136,6 +4400,12 @@
       "language": "Emacs Lisp",
       "prefix_sha256": "f43cc451744a24761b97f79f9a179a2014dbed385b3bf1997d1e37e15b408ece",
       "bytes": 318
+    },
+    {
+      "path": "Emacs Lisp/symbol-releases.eld",
+      "language": "Emacs Lisp",
+      "prefix_sha256": "cadc8a35a09b074b721fafe06b4402797e478ee1299a8f3879e628f28cc8c2a0",
+      "bytes": 1410
     },
     {
       "path": "EmberScript/momentComponent.em",
@@ -5890,6 +6160,12 @@
       "bytes": 1455
     },
     {
+      "path": "Goose/csv.goose",
+      "language": "Goose",
+      "prefix_sha256": "a49b0647f4a2f8ca36170e5a184ab6c6e505492434d0a10a5e05127e96da61ba",
+      "bytes": 2833
+    },
+    {
       "path": "Gosu/Hello.gst",
       "language": "Gosu",
       "prefix_sha256": "99844c8e859ec3e54387bd0404f129d94f13b5b53dd36448acefb17c8963c942",
@@ -6404,6 +6680,24 @@
       "language": "HIP",
       "prefix_sha256": "60a1253f164c61694f07b963f4ec901c3450fb068a0f15e9f42cfbd1a2376681",
       "bytes": 3921
+    },
+    {
+      "path": "HLASM/APFCHECK.asm",
+      "language": "HLASM",
+      "prefix_sha256": "ba48e8bc4a7b3ca862f28b58eb94027d5580aa03731dd03ff1bdcbd40d24f330",
+      "bytes": 9052
+    },
+    {
+      "path": "HLASM/COBDATFT.asm",
+      "language": "HLASM",
+      "prefix_sha256": "f0f69d4e8a3cd5b378ded9bd9dd4175d5d4c971762b6be82ee4f29ee0ab8dfce",
+      "bytes": 2494
+    },
+    {
+      "path": "HLASM/mxetmrxr.asm",
+      "language": "HLASM",
+      "prefix_sha256": "39ead5ba34c7d31b414346a71fcdaa113f17f7bee7b08de7a30bcbf890537503",
+      "bytes": 3888
     },
     {
       "path": "HLSL/accelerated_surface_win.hlsl",
@@ -7000,6 +7294,18 @@
       "bytes": 911
     },
     {
+      "path": "IFC/column-straight-rectangle-tessellation.ifc",
+      "language": "IFC",
+      "prefix_sha256": "58bb9b2cae96edf2c368de95f526650f3f282e4e7fc37c0065c501bdbeed00a1",
+      "bytes": 4594
+    },
+    {
+      "path": "IFC/wall-with-opening-and-window.ifc",
+      "language": "IFC",
+      "prefix_sha256": "73b0e45d931d5dc13bfee5fdc7bd80f796526445458b2de74c4168d209097832",
+      "bytes": 12492
+    },
+    {
       "path": "IGOR Pro/CodeBrowser.ipf",
       "language": "IGOR Pro",
       "prefix_sha256": "377f8f8c4503c74915b7e7b5a2f3c54da0d57e4f95d492c623d95803d3208c62",
@@ -7150,6 +7456,12 @@
       "bytes": 114
     },
     {
+      "path": "INI/filenames/.codespellrc",
+      "language": "INI",
+      "prefix_sha256": "7c7e35aca0b71d0ffdd66c48545096d7c72731b14531a7ae851c5e874dda4f51",
+      "bytes": 458
+    },
+    {
       "path": "INI/filenames/.coveragerc",
       "language": "INI",
       "prefix_sha256": "6aee0d1a150c0aa6d1ebe744abc8a65e48872c43e2642da4f6fb27d1236179b3",
@@ -7166,6 +7478,12 @@
       "language": "INI",
       "prefix_sha256": "0bac7c8ff25227df6a547eb90d6002cf95a0a650f77de48aa3481816f3d8c9e4",
       "bytes": 111
+    },
+    {
+      "path": "INI/filenames/.perlcriticrc",
+      "language": "INI",
+      "prefix_sha256": "19e372c5aad3da0c26f88de19e95384bc4eb1eaef40ff68b6cfbdd1cdd8d3401",
+      "bytes": 198
     },
     {
       "path": "INI/filenames/.pylintrc",
@@ -7282,6 +7600,18 @@
       "bytes": 233
     },
     {
+      "path": "Ignore List/filenames/.aiexclude",
+      "language": "Ignore List",
+      "prefix_sha256": "596ec680c17b5e6061564c6ff7539acd2082c55b80055beeb92410bbe08d5b3b",
+      "bytes": 435
+    },
+    {
+      "path": "Ignore List/filenames/.aiignore",
+      "language": "Ignore List",
+      "prefix_sha256": "0db7bbe29902a97abe1aa7ca388cf69b2561bb727727b95c2fd1564c2c40bd22",
+      "bytes": 3526
+    },
+    {
       "path": "Ignore List/filenames/.atomignore",
       "language": "Ignore List",
       "prefix_sha256": "a0e09148ff27cd9d594bc51cd5ed312ab1d64d9adbb68b7d773a87e61ff90316",
@@ -7306,10 +7636,22 @@
       "bytes": 201
     },
     {
+      "path": "Ignore List/filenames/.clang-format-ignore",
+      "language": "Ignore List",
+      "prefix_sha256": "f374134d99ca2982912c4393c203c6fcb47987458192e157abe43b22339fe21a",
+      "bytes": 85
+    },
+    {
       "path": "Ignore List/filenames/.coffeelintignore",
       "language": "Ignore List",
       "prefix_sha256": "1bffdd9efde2713eca44ea27077511d9a727ac33b836af39de0474d24f980751",
       "bytes": 27
+    },
+    {
+      "path": "Ignore List/filenames/.cursorignore",
+      "language": "Ignore List",
+      "prefix_sha256": "f076140372adab8580b74291ae8de8a46802e4b344ed40f79e5f929ada148eca",
+      "bytes": 995
     },
     {
       "path": "Ignore List/filenames/.cvsignore",
@@ -7334,6 +7676,12 @@
       "language": "Ignore List",
       "prefix_sha256": "90c7e68c10316f6c4a98a9b91d41e6d9c0498055a3028b49608ea91cadc3cc30",
       "bytes": 50
+    },
+    {
+      "path": "Ignore List/filenames/.elpaignore",
+      "language": "Ignore List",
+      "prefix_sha256": "830da08c0e9ec4380a2fbcdb80b9fc1975eda32f2fcf6f154e79dd89fe7c2944",
+      "bytes": 47
     },
     {
       "path": "Ignore List/filenames/.eslint-ignore",
@@ -7378,6 +7726,12 @@
       "bytes": 69
     },
     {
+      "path": "Ignore List/filenames/.nxignore",
+      "language": "Ignore List",
+      "prefix_sha256": "b9380b54da152d46f56c63059640b09357216cd9194ccea25d84b62c14a4ea61",
+      "bytes": 123
+    },
+    {
       "path": "Ignore List/filenames/.prettierignore",
       "language": "Ignore List",
       "prefix_sha256": "4fa99dbd3d67429cfc8b613f5e13a61d151aa00f7ff6244698749e681a9fe809",
@@ -7388,6 +7742,12 @@
       "language": "Ignore List",
       "prefix_sha256": "00a0233dedac2ba0d36e48e4cdff65b5c0dd7ffdf3934ddfc3334de1b2ec6faf",
       "bytes": 101
+    },
+    {
+      "path": "Ignore List/filenames/.stow-local-ignore",
+      "language": "Ignore List",
+      "prefix_sha256": "8e7d75b82a2afd1cda4c3edd936e494beb4532edb7a7cc1e6b8abce2413bdf2c",
+      "bytes": 42
     },
     {
       "path": "Ignore List/filenames/.stylelintignore",
@@ -7448,6 +7808,12 @@
       "language": "Imba",
       "prefix_sha256": "d8783d502c8f0ea35ce060238d15ca06259f293e48224a90dc16811ede99f94c",
       "bytes": 2020
+    },
+    {
+      "path": "Indent Profile/filenames/.indent.pro",
+      "language": "Indent Profile",
+      "prefix_sha256": "a81a2a383b4e693f76df30a08665cc5d99b5e1d1e61c3fcb3d782ad6dc893be1",
+      "bytes": 1600
     },
     {
       "path": "Inform 7/Trivial Extension.i7x",
@@ -7652,6 +8018,12 @@
       "language": "JSON",
       "prefix_sha256": "37cb97d0b337ae65cb0226cdb956e08aa17eab9211d66eb384406dc710ac4854",
       "bytes": 247
+    },
+    {
+      "path": "JSON/filenames/.autorc",
+      "language": "JSON",
+      "prefix_sha256": "28489b34fffbe4ee2cdad5037b71a074cacae24e708852e39d54de07f01a1462",
+      "bytes": 321
     },
     {
       "path": "JSON/filenames/.htmlhintrc",
@@ -8728,6 +9100,24 @@
       "bytes": 853
     },
     {
+      "path": "KerML/parser_features_demo_advanced_bodies.kerml",
+      "language": "KerML",
+      "prefix_sha256": "13c7bb2d1e92cbb1718dfbff5e6730e4759a1595ded25cc93245449e63db5b58",
+      "bytes": 2776
+    },
+    {
+      "path": "KerML/parser_features_demo_binding.kerml",
+      "language": "KerML",
+      "prefix_sha256": "d30fbba4bcadd2251afbf0cad2ef2307de9818ed1d88524b13b317295f98b966",
+      "bytes": 1966
+    },
+    {
+      "path": "KerML/parser_features_demo_declarations.kerml",
+      "language": "KerML",
+      "prefix_sha256": "ae6327b40b9ccb342ce2324c57810b7a3a3674395a37ee66ab9e6b7e3fe943fd",
+      "bytes": 2719
+    },
+    {
       "path": "KerboScript/hoverslam.ks",
       "language": "KerboScript",
       "prefix_sha256": "0a7174a42e8a3628e68fd360c276f5e01fdb30b771b2c801dd08ab398b39630d",
@@ -9592,6 +9982,24 @@
       "bytes": 3940
     },
     {
+      "path": "Lumerical Script/GC_farfield.lsf",
+      "language": "Lumerical Script",
+      "prefix_sha256": "6b0bdeb16624dd3a3f6a2412a3a33abb3d3369a653fbdb8806fc2675a6df4165",
+      "bytes": 3765
+    },
+    {
+      "path": "Lumerical Script/Lumerical_Functions.lsf",
+      "language": "Lumerical Script",
+      "prefix_sha256": "7fa46b6264cd3818cce1b9bd6f1eae7fe63f31dc396f243df56f1d7d4f8f45f9",
+      "bytes": 3043
+    },
+    {
+      "path": "Lumerical Script/lens_construct.lsf",
+      "language": "Lumerical Script",
+      "prefix_sha256": "bc283fdcd592d2c844412b26182d6e0abaae5f8049bcf398f87bc68a57534756",
+      "bytes": 2082
+    },
+    {
       "path": "M/Comment.m",
       "language": "M",
       "prefix_sha256": "58f015e83ded0cb694d235088213bc6b07fcd595fe15b7452527413d3d938912",
@@ -10108,6 +10516,24 @@
       "bytes": 3077
     },
     {
+      "path": "METAFONT/ascii.mf",
+      "language": "METAFONT",
+      "prefix_sha256": "c15f55dbc173db456622d0f3916ea0ecd99d212d66517afc316dfb521c8f7481",
+      "bytes": 6074
+    },
+    {
+      "path": "METAFONT/igo.mf",
+      "language": "METAFONT",
+      "prefix_sha256": "2dbc7a9465a3f67e20cd536fcc4c94fd321dadbe55f17c2174a92e8669587230",
+      "bytes": 7457
+    },
+    {
+      "path": "METAFONT/skakbrikker.mf",
+      "language": "METAFONT",
+      "prefix_sha256": "aa84dc33d58d5228219b987ed7ad365eb4d5ba02a2269198056b493155fbed13",
+      "bytes": 3871
+    },
+    {
       "path": "MLIR/const-fold.mlir",
       "language": "MLIR",
       "prefix_sha256": "351537ecd8eac69668d1671b671adf449da4c7213a938d6291c16794c0b10ec4",
@@ -10268,6 +10694,30 @@
       "language": "Makefile",
       "prefix_sha256": "cd58cf63d02b8c9600155ac584d2d1bc480a034896763b6b17266daeb305ee06",
       "bytes": 29
+    },
+    {
+      "path": "Maple/automated_CRX.mpl",
+      "language": "Maple",
+      "prefix_sha256": "e69b73ab5f46bc033fb8f1bc3dd8c39086a1cf23ccf0e6fa8b46e0b62268616d",
+      "bytes": 3300
+    },
+    {
+      "path": "Maple/automated_yumi.mpl",
+      "language": "Maple",
+      "prefix_sha256": "fbfd95c53efc03aa09c98bd1a14d1ee50a5bfb10febe18b11c90e63574bdf86a",
+      "bytes": 7641
+    },
+    {
+      "path": "Maple/leg.maple",
+      "language": "Maple",
+      "prefix_sha256": "2e278c456776273b03b1f8b80c6714d55e4433d7f2202e77fb66f1517ecfd35c",
+      "bytes": 3117
+    },
+    {
+      "path": "Maple/sharm.maple",
+      "language": "Maple",
+      "prefix_sha256": "312c2436670a42ab590782377493de8a3d171f16be03e0ee7364abb76637035e",
+      "bytes": 2398
     },
     {
       "path": "Markdown/README.mdown",
@@ -10550,6 +11000,24 @@
       "language": "Meson",
       "prefix_sha256": "e595c72bda43db4fb674331cdc54c0857a19441232624bb0ab76dc21d936f6f3",
       "bytes": 58
+    },
+    {
+      "path": "MetaPost/3d10.mp",
+      "language": "MetaPost",
+      "prefix_sha256": "fbf217b85a29b556b5ff31d36c449d507ec83c5dbf3beb61a50bc4b006b35770",
+      "bytes": 4114
+    },
+    {
+      "path": "MetaPost/blockdraw.mp",
+      "language": "MetaPost",
+      "prefix_sha256": "3b4a7da6f2a797a463081cac35bd5fe0196f24e455e35e7433fda3b9154d6556",
+      "bytes": 8169
+    },
+    {
+      "path": "MetaPost/optika.mp",
+      "language": "MetaPost",
+      "prefix_sha256": "0662958d202ae87a81c3c66076294055138b2860717ffb74b1f2c9c58e014da7",
+      "bytes": 810
     },
     {
       "path": "Metal/ITMVisualisationEngine.metal",
@@ -10946,6 +11414,12 @@
       "language": "MoonBit",
       "prefix_sha256": "5847e01a73b9abdfbe4daf25a90ebfcc2eac14298018996710fe5d6a3123f6a5",
       "bytes": 414
+    },
+    {
+      "path": "MoonBit/filenames/pkg.generated.mbti",
+      "language": "MoonBit",
+      "prefix_sha256": "7a47155d1a01b29dff532e52d29093942a8e3e11ff72d2feff931ae463bee692",
+      "bytes": 630
     },
     {
       "path": "MoonBit/nqueens.mbt",
@@ -12130,6 +12604,18 @@
       "bytes": 364
     },
     {
+      "path": "Option List/filenames/.ert-runner",
+      "language": "Option List",
+      "prefix_sha256": "8a1f45fd35e89c6a718f1972a4430c194ea5acd5e6b9dfc516d9ae30e948f803",
+      "bytes": 44
+    },
+    {
+      "path": "Option List/filenames/.perltidyrc",
+      "language": "Option List",
+      "prefix_sha256": "317e2b478fea742624fc3c3cf851e6e43027331aa4045acc64916af6d3b2c646",
+      "bytes": 164
+    },
+    {
       "path": "Option List/filenames/.rspec",
       "language": "Option List",
       "prefix_sha256": "843c3be7a868d32f5a1b270e3727a82e07265c2569005154b929185d8cb340b1",
@@ -12368,6 +12854,24 @@
       "language": "PHP",
       "prefix_sha256": "3771e2e43d57c2302b5a2ac88177d8524b978648d9a4fcd398973f553127e8a9",
       "bytes": 127
+    },
+    {
+      "path": "PLI/R0010101.pli",
+      "language": "PL/I",
+      "prefix_sha256": "a8c1531b4b5ac4a3adebbdcb12d1888e4938da89400f39d3069d1db227a40935",
+      "bytes": 6735
+    },
+    {
+      "path": "PLI/R0014423.pli",
+      "language": "PL/I",
+      "prefix_sha256": "8370b060a5c483f294b5b419b35084648db10646facc23c8ce2345c00afb9bf7",
+      "bytes": 11974
+    },
+    {
+      "path": "PLI/symbols.pl1",
+      "language": "PL/I",
+      "prefix_sha256": "f834ee4d3c39626f618a9ad464cc4e503cf06f390092bc500a25e65e9083b639",
+      "bytes": 10300
     },
     {
       "path": "PLSQL/myobject.sql",
@@ -13822,6 +14326,12 @@
       "bytes": 40883
     },
     {
+      "path": "Python/example_1.vpy",
+      "language": "Python",
+      "prefix_sha256": "b8f310d96381dc5c2c6c8539f73843c7fd02b5b7076c158f86804a3184462c8b",
+      "bytes": 209
+    },
+    {
       "path": "Python/filenames/.gclient",
       "language": "Python",
       "prefix_sha256": "d890ab8374893a6152dd2186e046c6726dabb63eedc43bc1c309dab773dfba1d",
@@ -13874,6 +14384,12 @@
       "language": "Python",
       "prefix_sha256": "e8588ff20a54a986270c337957e40c1f75927213a22557fb574441e863e8b0b6",
       "bytes": 10182
+    },
+    {
+      "path": "Python/rife.vpy",
+      "language": "Python",
+      "prefix_sha256": "3eaa8454b0a22c5195c4ec15005652d82ee0c0e618b0f84bc388d98e9f8e07e9",
+      "bytes": 1696
     },
     {
       "path": "Python/simpleclient.rpy",
@@ -15724,6 +16240,24 @@
       "bytes": 1613
     },
     {
+      "path": "STEP/Base.step",
+      "language": "STEP",
+      "prefix_sha256": "d8cfcc22e4786b6c4e4787b8e22fa9bb2179c5367c434ef34be31a8fb5c9eeec",
+      "bytes": 45407
+    },
+    {
+      "path": "STEP/cube.step",
+      "language": "STEP",
+      "prefix_sha256": "c15543438e7fa2f8e04a90f50b708a497aebd56fd5f0df8e72e20015aa27dca4",
+      "bytes": 7660
+    },
+    {
+      "path": "STEP/cube.stp",
+      "language": "STEP",
+      "prefix_sha256": "cfa52db7eab6fe6a73986a87aff8702d24431bdb7da6382afdd94234deb3f648",
+      "bytes": 8010
+    },
+    {
       "path": "STON/Array.ston",
       "language": "STON",
       "prefix_sha256": "67358ed8fd6cd4d8aac33acaa376b58237beb891c3e984e505d3e57e43f7d320",
@@ -15886,6 +16420,12 @@
       "bytes": 891
     },
     {
+      "path": "Scala/build.mill",
+      "language": "Scala",
+      "prefix_sha256": "10ad30b8754c03a3555364afd4f8bd14b1f6b9f54b3af319ead936a513a6cb7e",
+      "bytes": 362
+    },
+    {
       "path": "Scala/build.sbt",
       "language": "Scala",
       "prefix_sha256": "ec216c255a78fb3507bd1f533663c6a0567a4080b10d18a6fb5e1db163a196fb",
@@ -15970,10 +16510,22 @@
       "bytes": 2053
     },
     {
+      "path": "Scheme/fft.ss",
+      "language": "Scheme",
+      "prefix_sha256": "56f771261863ecea18fb89b5286503056bc41f2bd2fbd3811a57050c0db24b0e",
+      "bytes": 2550
+    },
+    {
       "path": "Scheme/lambdastar.sls",
       "language": "Scheme",
       "prefix_sha256": "d3e29e57bddd27ababed9f28cd40f1ad633e50d4075c94ae8a3d528763a261cf",
       "bytes": 1079
+    },
+    {
+      "path": "Scheme/matrix.ss",
+      "language": "Scheme",
+      "prefix_sha256": "ed85457778a45775e33b446432f5b1b8dda1e8d0ad3b3d9cae1bf6101ed3d0e8",
+      "bytes": 4629
     },
     {
       "path": "Scheme/r7rs.scm",
@@ -16510,6 +17062,18 @@
       "bytes": 1011
     },
     {
+      "path": "Silverstripe Templates/CheckboxSetField.ss",
+      "language": "Silverstripe Templates",
+      "prefix_sha256": "4893dacb6ec35a35235ec7a686f39c958a4b5bfe985dad3222dd22ee9b3b20d3",
+      "bytes": 894
+    },
+    {
+      "path": "Silverstripe Templates/page.ss",
+      "language": "Silverstripe Templates",
+      "prefix_sha256": "5e8f05a92a64df5881e8c13e2ca89f2fa3148de96e6a02ccf2868d823a94b2d9",
+      "bytes": 1415
+    },
+    {
       "path": "Simple File Verification/linguist.sfv",
       "language": "Simple File Verification",
       "prefix_sha256": "b54732c15d8b80330c639db45b1f41d97458b58fd81a94b831865080863902a5",
@@ -16916,6 +17480,12 @@
       "language": "Starlark",
       "prefix_sha256": "5571158f7e661cf850806a385615fec78766285d2936403e529af005e85399d6",
       "bytes": 16245
+    },
+    {
+      "path": "Starlark/toolchain.MODULE.bazel",
+      "language": "Starlark",
+      "prefix_sha256": "0219b330f78c51a6e5be79f1db6eb60bccff5ce7912aacd064e7cf5d635f3695",
+      "bytes": 7063
     },
     {
       "path": "Stata/common.doh",
@@ -17344,6 +17914,24 @@
       "bytes": 82
     },
     {
+      "path": "SysML/mission.sysml",
+      "language": "SysML",
+      "prefix_sha256": "2f267ab7b21689c0935664e74578e0906f184916376d56a4b87085ebb4692a93",
+      "bytes": 4678
+    },
+    {
+      "path": "SysML/rover.sysml",
+      "language": "SysML",
+      "prefix_sha256": "707baf3c4e4920fc8809090f7b00d38fc5af6519a9ba62b3d564725d5b9595ca",
+      "bytes": 3806
+    },
+    {
+      "path": "SysML/spacecraft-comms.sysml",
+      "language": "SysML",
+      "prefix_sha256": "4058b994e63913b32215aafa1b7a6c84639ce610547c694b64c7854b54b7463a",
+      "bytes": 6607
+    },
+    {
       "path": "SystemVerilog/endpoint_phy_wrapper.svh",
       "language": "SystemVerilog",
       "prefix_sha256": "21af6d73521188e428e35a7d18cf02c63d8d3b1cccc28520d9abff2f7a398297",
@@ -17528,6 +18116,18 @@
       "language": "TSQL",
       "prefix_sha256": "1768176d02d40ee5ad6b47e4b405b2da4adacc7fd2bd1d13d9cddd344000ec06",
       "bytes": 227
+    },
+    {
+      "path": "TSRX/docs-footer.tsrx",
+      "language": "TSRX",
+      "prefix_sha256": "b45ef7e089ff8e95fda17e978ece68f4683d2358b3b8660f49b96f8e25fb5dc6",
+      "bytes": 613
+    },
+    {
+      "path": "TSRX/recent-entries.tsrx",
+      "language": "TSRX",
+      "prefix_sha256": "0e896e3ee341b5634656018a09e8c9ee4bff07d2f73503ff79b05d94ee74e942",
+      "bytes": 3490
     },
     {
       "path": "TSV/input.tsv",
@@ -18160,6 +18760,24 @@
       "bytes": 1521
     },
     {
+      "path": "Uiua/http_server.ua",
+      "language": "Uiua",
+      "prefix_sha256": "fd7ce2c2c887b53cdea0f903f54e55a8645d4b637ea13652ecf3c13cc59e7476",
+      "bytes": 1353
+    },
+    {
+      "path": "Uiua/markov.ua",
+      "language": "Uiua",
+      "prefix_sha256": "be1099b08fcdf9bffba18cc25956642f88fda0b9fac33a8ae1139e4fe044b29a",
+      "bytes": 963
+    },
+    {
+      "path": "Uiua/n-body.ua",
+      "language": "Uiua",
+      "prefix_sha256": "82ab7d41de030ec6ab5b115540c917b9ce19a42a950f1cd89a95efa8c3bfe556",
+      "bytes": 519
+    },
+    {
       "path": "Unity3D Asset/GapTile.mat",
       "language": "Unity3D Asset",
       "prefix_sha256": "2a67a05deadf0dcbe37b80339e9927cafa8c377df98a0f60d6aee66a5286705d",
@@ -18170,6 +18788,18 @@
       "language": "Unity3D Asset",
       "prefix_sha256": "6a0df471082be45056a91b6e47cdc8a966992f7ab1a2aae66342faa8a547ea05",
       "bytes": 3734
+    },
+    {
+      "path": "Unity3D Asset/LayoutSimple.wlt",
+      "language": "Unity3D Asset",
+      "prefix_sha256": "fa94fe31812de692e5dbcabf13035c8b8d0f8ba3ff8851156128fe0ebd8b7dcc",
+      "bytes": 14946
+    },
+    {
+      "path": "Unity3D Asset/LayoutVertical.wlt",
+      "language": "Unity3D Asset",
+      "prefix_sha256": "aa330cd2a71a96526ccf8eccd98735f778b3591142e3fb1693f2c71d1a82eab7",
+      "bytes": 14444
     },
     {
       "path": "Unity3D Asset/Tiles.meta",
@@ -18568,6 +19198,18 @@
       "bytes": 5275
     },
     {
+      "path": "Veryl/fifo.veryl",
+      "language": "Veryl",
+      "prefix_sha256": "84e12be7d11bb470f04e56aee5d57817551c64f6e6dc8cb79fc87266dd10c562",
+      "bytes": 4764
+    },
+    {
+      "path": "Veryl/fifo_controller.veryl",
+      "language": "Veryl",
+      "prefix_sha256": "dfa13341182d8521a222b859f82f9dcb23f7591a14497b839bff2056097d8c9b",
+      "bytes": 11961
+    },
+    {
       "path": "Vespa Schema Definition/msmarco.sd",
       "language": "Vespa Schema Definition",
       "prefix_sha256": "5293a714554c76acf0f98e46847e94636b3fd3559c437c4871e44c10b25b08b2",
@@ -18656,6 +19298,24 @@
       "language": "Vim script",
       "prefix_sha256": "97ab7b44b03a8c8f7290e2aa8497759a35e68ca00d5e66a9a5ddb09682f7a852",
       "bytes": 7400
+    },
+    {
+      "path": "Vim9 Script/advanced.vim",
+      "language": "Vim9 Script",
+      "prefix_sha256": "a52c820b5e1ec3a1717638f79edb835da5420528b8dc187b8043d54d573a7a99",
+      "bytes": 4190
+    },
+    {
+      "path": "Vim9 Script/basic.vim",
+      "language": "Vim9 Script",
+      "prefix_sha256": "0005b8d2bd55710a6e6940b83e00719fd2e9982c4c5dd181ff877cacff2933c7",
+      "bytes": 1006
+    },
+    {
+      "path": "Vim9 Script/copilot-chat.vim",
+      "language": "Vim9 Script",
+      "prefix_sha256": "4a42da68e3d78ca777f28c964418a4093c8148ff4941e41ac2f644b29880c66f",
+      "bytes": 3331
     },
     {
       "path": "Visual Basic .NET/Index.vbhtml",
@@ -18812,6 +19472,18 @@
       "language": "WDL",
       "prefix_sha256": "0313b1918c09fe5a00c82ad71789faaffd5cc31fec8f53a30ad48295d83d5694",
       "bytes": 923
+    },
+    {
+      "path": "WESL/custom_material.wesl",
+      "language": "WESL",
+      "prefix_sha256": "293ee3ed34fbb1872b7a1772841501179e5564210dd29a7c1c6bc81ad6d64bf7",
+      "bytes": 667
+    },
+    {
+      "path": "WESL/shader_defs.wesl",
+      "language": "WESL",
+      "prefix_sha256": "dc5b2a1cea48e72660ed07abb1a250b0b3022168e38675e072f6b47a7eeb5a6e",
+      "bytes": 367
     },
     {
       "path": "WGSL/animate_shader.wgsl",
@@ -19082,6 +19754,12 @@
       "language": "Wolfram Language",
       "prefix_sha256": "9f039f24aa2a5e29b948433c238d3d8becf958ec198cd6444698c0a31bbfe521",
       "bytes": 281
+    },
+    {
+      "path": "Wolfram Language/WSTP.wlt",
+      "language": "Wolfram Language",
+      "prefix_sha256": "5beef857fd20c04bb0280e355812fefa1ac593b0378a367cc0d38d4119c61d82",
+      "bytes": 3636
     },
     {
       "path": "Wolfram Language/configure-jupyter.wls",
@@ -19442,6 +20120,12 @@
       "language": "XML",
       "prefix_sha256": "f8eea50b8221ba1791380fe908ffa85cbd0ddcecf4dc9cb6b0cc56d3d2d0116b",
       "bytes": 773
+    },
+    {
+      "path": "XML/WindowsSandbox.wsb",
+      "language": "XML",
+      "prefix_sha256": "58a63b7b8e5a1015a0edb3e89add56be8b005a26600d6de4560655dd122cb476",
+      "bytes": 958
     },
     {
       "path": "XML/XmlIO.pluginspec",
@@ -20212,10 +20896,22 @@
       "bytes": 9132
     },
     {
+      "path": "eC/List.ec",
+      "language": "eC",
+      "prefix_sha256": "07db4466f7261008f0e55bbe8e03856367d2f3c092ede79cb67c0c6b3c8a618c",
+      "bytes": 2236
+    },
+    {
       "path": "edn/bigger-than-pluto.edn",
       "language": "edn",
       "prefix_sha256": "6749e56bcf6b8892bda1f50a4acf13f9ced1e5aabafe0a8570be85cae4a2307e",
       "bytes": 2295
+    },
+    {
+      "path": "env-spec/filenames/.env.schema",
+      "language": "env-spec",
+      "prefix_sha256": "b99066afcb753619ba59159d7e402a850b7dc44671741055347669859db36fab",
+      "bytes": 8546
     },
     {
       "path": "fish/config.fish",
@@ -20276,6 +20972,24 @@
       "language": "kvlang",
       "prefix_sha256": "3979fcd7db4f65f422674dca85492c8ca7a0c56fc553b7df2705f91228db7cad",
       "bytes": 3187
+    },
+    {
+      "path": "lsFusion/Bank.lsf",
+      "language": "lsFusion",
+      "prefix_sha256": "38b209dc14d57f323cd22edc9894ec13eb8dc3f6109378295f84d95ad9ba24a5",
+      "bytes": 1049
+    },
+    {
+      "path": "lsFusion/DiscountCard.lsf",
+      "language": "lsFusion",
+      "prefix_sha256": "938b8da4ff05b1d99a080cba49dfa0a6ccc5f4520843d8a454ad1ad33b92760d",
+      "bytes": 1101
+    },
+    {
+      "path": "lsFusion/ManufacturingOrderCost.lsf",
+      "language": "lsFusion",
+      "prefix_sha256": "786eff896f60be98d24fbcc04d92cb9db63f8e777a17a882ed1b52e3c2dcf35d",
+      "bytes": 2439
     },
     {
       "path": "mIRC Script/AutoHostmeBot.mrc",
