@@ -23,7 +23,7 @@ type textStream struct {
 	classifier             classifier.Stream
 	declared               bool
 	templates              templateStream
-	heuristics             [heuristicBytes]byte
+	heuristics             *[heuristicBytes]byte
 	heuristicSize          int
 	prefix                 [utf8BOMBytes]byte
 	prefixOffsets          [utf8BOMBytes + 1]uint64
@@ -55,7 +55,8 @@ type textStream struct {
 
 func (s *textStream) reset() {
 	stream := s.classifier
-	*s = textStream{classifier: stream}
+	heuristics := s.heuristics
+	*s = textStream{classifier: stream, heuristics: heuristics}
 	s.classifier.Reset(&s.analysis.classification)
 	s.lexical.startLine()
 }
@@ -64,6 +65,11 @@ func (s *textStream) write(data []byte, sourceAt func(int) uint64) {
 	s.templates.write(data, sourceAt)
 	if !s.declared {
 		s.classifier.Write(data)
+	}
+	// The buffer is scratch: only its first heuristicSize bytes are
+	// ever read, so it need not be cleared on reset.
+	if s.heuristics == nil {
+		s.heuristics = new([heuristicBytes]byte)
 	}
 	s.heuristicSize += copy(s.heuristics[s.heuristicSize:], data)
 	if s.ready {
@@ -264,7 +270,9 @@ func (s *textStream) finish(complete bool, heuristic uint16) Analysis {
 	} else {
 		s.templates.finish(&s.analysis)
 		s.classifier.Finish()
-		analyzeHeuristics(s.heuristics[:s.heuristicSize], &s.analysis, heuristic)
+		if s.heuristics != nil {
+			analyzeHeuristics(s.heuristics[:s.heuristicSize], &s.analysis, heuristic)
+		}
 	}
 	return s.analysis
 }

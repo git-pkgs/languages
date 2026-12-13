@@ -37,9 +37,11 @@ func (a *Analysis) classify(candidates Set) Result {
 	if candidates.Empty() && a.classification.Tokens < minimumClassifierTokens {
 		return Result{Confidence: None}
 	}
-	first, _ := a.classification.Best(func(i int) bool {
-		return candidates.Empty() || candidates.Has(classifierLanguages[i])
-	})
+	var accept func(int) bool
+	if !candidates.Empty() {
+		accept = func(i int) bool { return candidates.Has(classifierLanguages[i]) }
+	}
+	first, _ := a.classification.Best(accept)
 	if first < 0 {
 		return Result{Confidence: None}
 	}
