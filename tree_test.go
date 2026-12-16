@@ -20,6 +20,9 @@ func TestTreeRollups(t *testing.T) {
 		{"api/helper.go", "package main\n", 1000},
 		{"bindings/native/library.c", "#include <stdio.h>\n", 1000},
 		{"main.go", "package main\n", 1000},
+		// Equal bytes with C; the file-count tier orders Python first.
+		{"dup1.py", "print('hello')\n", 500},
+		{"dup2.py", "print('hello')\n", 500},
 	} {
 		languages.Analyze([]byte(file.source), false, &analysis)
 		if err := tree.Add(file.name, file.size, &analysis); err != nil {
@@ -31,9 +34,10 @@ func TestTreeRollups(t *testing.T) {
 	want := []languages.LanguageTotals{
 		{Language: "Go", FileTotals: languages.FileTotals{Files: 3, Bytes: 7000}},
 		{Language: "TypeScript", FileTotals: languages.FileTotals{Files: 1, Bytes: 2000}},
+		{Language: "Python", FileTotals: languages.FileTotals{Files: 2, Bytes: 1000}},
 		{Language: "C", FileTotals: languages.FileTotals{Files: 1, Bytes: 1000}},
 	}
-	if root.Path != "." || root.Summary.Files != 5 || root.Summary.Bytes != 10000 || root.Summary.Incomplete != 5 || !reflect.DeepEqual(root.Summary.Languages, want) {
+	if root.Path != "." || root.Summary.Files != 7 || root.Summary.Bytes != 11000 || root.Summary.Incomplete != 7 || !reflect.DeepEqual(root.Summary.Languages, want) {
 		t.Fatalf("root: %+v", root)
 	}
 	if len(root.Children) != 3 || root.Children[0].Path != "api" || root.Children[1].Path != "bindings" || root.Children[2].Path != "web" {

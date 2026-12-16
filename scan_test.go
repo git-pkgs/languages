@@ -119,6 +119,30 @@ func TestScanExclusions(t *testing.T) {
 	}
 }
 
+func TestScanNestedExclusion(t *testing.T) {
+	files := fstest.MapFS{
+		"vendor/a.go":        {Data: []byte("package vendor\n")},
+		"src/vendor/leak.go": {Data: []byte("package leak\n")},
+		"src/main.go":        {Data: []byte("package main\n")},
+	}
+	tree, err := languages.Scan(context.Background(), files, languages.ScanOptions{Exclude: func(name string, _ fs.DirEntry) bool {
+		return name == "src/vendor"
+	}})
+	if err != nil {
+		t.Fatal(err)
+	}
+	root := tree.Root()
+	if root.Summary.Files != 2 || root.Summary.Bytes != 28 || len(root.Children) != 2 || root.Children[0].Path != "src" || root.Children[1].Path != "vendor" {
+		t.Fatal(root)
+	}
+	if src, ok := tree.Subtree("src"); !ok || src.Summary.Files != 1 || src.Summary.Bytes != 13 {
+		t.Fatal(src, ok)
+	}
+	if _, ok := tree.Subtree("src/vendor"); ok {
+		t.Fatal("excluded directory present")
+	}
+}
+
 func TestScanFullFiles(t *testing.T) {
 	header := strings.Repeat("# header\n", 16000)
 	files := fstest.MapFS{
