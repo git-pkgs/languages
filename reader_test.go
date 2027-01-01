@@ -168,7 +168,7 @@ func TestAnalyzeReaderAllocations(t *testing.T) {
 				t.Fatal(err)
 			}
 		})
-		if allocations > 1 || analysis.Bytes != int64(len(data)) || analysis.Prefix || analysis.Result().Language != languages.Ruby {
+		if allocations > 1 && !raceEnabled || analysis.Bytes != int64(len(data)) || analysis.Prefix || analysis.Result().Language != languages.Ruby {
 			t.Fatalf("lines=%d allocations=%g bytes=%d result=%+v", lines, allocations, analysis.Bytes, analysis.Result())
 		}
 	}
